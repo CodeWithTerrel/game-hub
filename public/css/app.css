@@ -1,0 +1,42 @@
+/*
+    Filename: app.css
+    Author:   Project Pink (prjpink2025)
+    Date:     2025-05-01
+    Purpose:  CSS styles for entire project
+*/
+
+/* theme colors */
+:root {
+    /* SaskPoly colors */
+    --sp-purple: #732181;
+    --sp-blue: #009abe;
+    --sp-green: #81bc00;
+    --sp-orange: #f38a00;
+    --sp-pink: #ea1c75;
+
+    --primary-color: var(--sp-purple);
+    --primary-hover-color: forestgreen;
+    --primary-bg: #ebe7f0;
+}
+
+.btn-primary {
+    --bs-btn-bg: var(--primary-color);
+    --bs-btn-hover-bg: var(--primary-hover-color);
+    --bs-btn-color: white;
+    --bs-btn-hover-color: white;
+}
+
+.btn-outline-primary {
+    --bs-btn-bg: white;
+    --bs-btn-hover-bg: var(--primary-hover-color);
+    --bs-btn-color: var(--primary-color);
+    --bs-btn-hover-color: white;
+}
+
+input[type=range] {
+    vertical-align: middle;
+}
+
+[hidden] {
+    display: none !important;
+}

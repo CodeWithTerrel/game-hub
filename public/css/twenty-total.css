@@ -1,0 +1,32 @@
+/*
+ Filename:    twenty-total.css
+ Student:     Josh Abell-Smith (abellsmith2025)
+ Course:      COSA 195 (Systems Project)
+ Date:        2025-05-20
+ Purpose:     Twenty Total CSS
+*/
+
+#twenty-total .card {
+    margin-bottom: 1rem;
+}
+
+#twenty-total .card-game-area .row {
+    flex-wrap: nowrap;
+    height: 3.4em;
+}
+#twenty-total .card-game-area .row:first-child {
+    height: 1.6em;
+}
+#twenty-total .card-game-area .col {
+    display: flex;
+    flex-flow: column nowrap;
+    box-sizing: content-box;
+    width: 1em;
+    flex: 0 0 1em;
+}
+#twenty-total .card-game-area .col > span {
+    position: absolute;
+    line-height: 1.4em;
+    z-index: 20;
+    align-self: center;
+}

@@ -1,0 +1,57 @@
+/* playing card used by the Card class */
+.playing-card, .card-game-area {
+    font-size: 8rem;
+}
+.card-game-area {
+    width: fit-content;
+    line-height: 1;
+}
+.playing-card {
+    display: inline-block;
+    position: relative;
+    user-select: none;
+    transform-style: preserve-3d;
+    width: 1em;
+    height: 1.4em;
+}
+
+.playing-card:not(.locked) {
+    cursor: pointer;
+}
+.playing-card:not(.locked).draggable {
+    cursor: grab;
+}
+.playing-card:not(.locked).draggable:active {
+    cursor: grabbing;
+}
+
+.playing-card img {
+    font-size: 0.25em;
+    backface-visibility: hidden;
+    border-radius: 0.2em;
+    outline: 4px solid transparent;
+    transition: transform 400ms ease-in-out, outline-color 100ms ease;
+}
+
+.playing-card.correct img {
+    outline-color: limegreen !important;
+}
+.playing-card.incorrect img {
+    outline-color: #E00 !important;
+}
+
+.playing-card:not(.locked):hover img {
+    outline-color: lavender;
+}
+
+.playing-card .card-face {
+    transform: rotate3d(0, 1, 0, -180deg);
+}
+
+.playing-card.face-up .card-face {
+    transform: rotate3d(0, 1, 0, 0);
+}
+
+.playing-card.face-up .card-back {
+    transform: rotate3d(0, 1, 0, 180deg);
+}

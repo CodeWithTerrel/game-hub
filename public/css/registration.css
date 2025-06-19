@@ -1,0 +1,65 @@
+/* registration.css */
+.registration-page {
+    margin: 2.5rem auto;
+    background-color: white;
+    padding: 4rem 3rem;
+    border-radius: 10px;
+    box-shadow: 0 15px 35px rgba(0, 0, 0, 0.2);
+    text-align: center;
+    width: 40%;
+    min-width: 35%;
+}
+
+.registration-page h1 {
+    font-weight: 700;
+    margin-bottom: 2rem;
+}
+
+.registration-page input {
+    width: 95%;
+    border: 1px solid #ced4da;
+    padding: 0.75rem;
+    border-radius: 5px;
+    margin: 0.5rem 0;
+}
+
+.password-wrapper {
+    position: relative;
+}
+
+.toggle-password {
+    position: absolute;
+    right: 10px;
+    top: 30%;
+    cursor: pointer;
+    color: #6f42c1;
+}
+
+.register-btn {
+    margin-top: 1.5rem;
+    background-color: #6f42c1;
+    color: white;
+    border: none;
+    padding: 0.75rem 2rem;
+    font-weight: bold;
+    font-size: 1rem;
+    border-radius: 5px;
+    box-shadow: 0 2px 2px rgba(0, 0, 0, 0.2);
+    cursor: pointer;
+}
+
+.register-btn:hover {
+    background-color: rgb(86, 51, 148);
+}
+
+.guest-link {
+    display: block;
+    margin-top: 1rem;
+    font-size: 0.9em;
+    color: #6f42c1;
+    text-decoration: none;
+}
+
+.guest-link:hover {
+    text-decoration: underline;
+}

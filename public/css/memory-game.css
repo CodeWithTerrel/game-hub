@@ -1,0 +1,59 @@
+/* memoryGame.css */
+
+#memory-game .card {
+    margin-block: 1rem;
+}
+
+#memory-grid {
+    display: grid;
+    height: fit-content;
+    gap: 6px;
+    grid-template-columns: repeat(4, 1fr);
+    align-items: center;
+    justify-items: center;
+}
+
+/* grid goes below settings and stats */
+@media (min-width: 768px) {
+    #memory-grid {
+        grid-template-columns: repeat(5, 1fr);
+    }
+}
+/* grid fits beside settings and stats */
+@media (min-width: 992px) {
+    #memory-grid {
+        gap: 20px;
+        grid-template-columns: repeat(4, 1fr);
+    }
+}
+@media (min-width: 1200px) {
+    #memory-grid {
+        grid-template-columns: repeat(5, 1fr);
+    }
+}
+@media (min-width: 1400px) {
+    #memory-grid {
+        grid-template-columns: repeat(6, 1fr);
+    }
+}
+/* shrink cards to fit on screen */
+@media (width < 768px) {
+    #memory-grid .playing-card {
+        font-size: 7rem;
+    }
+}
+@media (width < 520px) {
+    #memory-grid .playing-card {
+        font-size: 6rem;
+    }
+}
+@media (width < 450px) {
+    #memory-grid .playing-card {
+        font-size: 5rem;
+    }
+}
+@media (width < 450px) {
+    #memory-grid .playing-card {
+        font-size: 4rem;
+    }
+}

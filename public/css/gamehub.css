@@ -1,0 +1,146 @@
+:root {
+    --sds-size-depth-100: 4px;
+    --sds-size-depth-negative-025: -1px;
+    --sds-color-black-200: rgba(0, 0, 0, 0.2);
+    --sds-color-black-100: rgba(0, 0, 0, 0.1);
+    --SaskPoly-Purple: #732181;
+}
+
+#gameSelect{
+    padding: 1em;
+    margin: 1em auto;
+    width: fit-content;
+
+    border-radius: 16px;
+    /* Drop Shadow/300 */
+    box-shadow: 0 var(--sds-size-depth-100) var(--sds-size-depth-100) var(--sds-size-depth-negative-025) var(--sds-color-black-200), 0 var(--sds-size-depth-100) var(--sds-size-depth-100) var(--sds-size-depth-negative-025) var(--sds-color-black-100);
+}
+
+#gameList {
+    /*Layout*/
+    display: flex;
+    height: 360px;
+    justify-content: center;
+    align-items: flex-start;
+    gap: 24px;
+}
+
+#gameList > div {
+    /*Layout*/
+    display: flex;
+    width: 240px;
+    flex-direction: column;
+    align-items: center;
+    align-self: stretch;
+    /*Style*/
+    border-radius: 16px;
+    background: var(--SaskPoly-Purple, #732181);
+}
+
+#gameList > div:hover:not(#comingSoon) {
+    background: #009abe;
+    cursor: pointer;
+}
+#gameList > div:hover:not(#comingSoon) > .title {
+    border: black solid;
+}
+#comingSoon{
+    opacity: 0.5;
+    filter: grayscale(1);
+}
+
+#gameList > div > .title {
+    /*Text Style*/
+    color: #1E1E1E;
+    font-size: 24px;
+    font-weight: 600;
+    line-height: 120%; /* 28.8px */
+    letter-spacing: -0.48px;
+
+    display: flex;
+    padding: 16px;
+    justify-content: center;
+    align-items: center;
+    gap: 8px;
+    align-self: stretch;
+    /*Style*/
+    border-radius: 8px;
+    border: 2px solid #767676;;
+    background: #E3E3E3;
+}
+
+#gameList > div > img {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    aspect-ratio: 5/7;
+
+    position: relative;
+
+    border-radius: 7px;
+    border: 1px solid  #000;
+}
+
+img#twentyfig1{
+    width: 150px;
+    height: 210px;
+    transform: rotate(-10deg);
+    gap: 10px;
+
+    right: 8%;
+    top: 5%;
+}
+
+img#twentyfig2{
+    width: 150px;
+    height: 210px;
+    transform: rotate(8deg);
+    gap: 10px;
+
+    left: 10%;
+    bottom: 41%;
+}
+
+#memory > img {
+    width: 90px;
+    height: 126px;
+    gap: 10px;
+}
+
+img#memoryfig1{
+    right: 20%;
+    top: 5%;
+}
+img#memoryfig2{
+    left: 20%;
+    bottom: 30.5%;
+}
+img#memoryfig3{
+    right: 20%;
+    bottom: 28%;
+}
+img#memoryfig4{
+    left: 20%;
+    bottom: 63.5%;
+
+}
+
+#comingSoon > img {
+    width: 120px;
+    height: 168px;
+    gap: 10px;
+}
+
+img#solitairefig1{
+    top: 5%;
+}
+img#solitairefig2{
+    bottom: 34%;
+}
+img#solitairefig3{
+    bottom: 73%;
+}
+img#solitairefig4{
+    bottom: 112%;
+}
