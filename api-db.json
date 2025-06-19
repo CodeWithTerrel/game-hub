@@ -1,0 +1,311 @@
+{
+  "products": [
+    {
+      "id": 1,
+      "title": "👁❤U Shampoo",
+      "size": "600ml",
+      "price": 8.99
+    },
+    {
+      "id": 2,
+      "title": "👁❤U Conditioner",
+      "size": "600ml",
+      "price": 9.99
+    },
+    {
+      "id": 3,
+      "title": "👁❤U Conditioner",
+      "size": "1.5L",
+      "price": 15.99
+    },
+    {
+      "id": 4,
+      "title": "👁❤U Shampoo",
+      "size": "1.5L",
+      "price": 14.99
+    },
+    {
+      "id": 5,
+      "title": "👁❤U Shampoo",
+      "size": "4L",
+      "price": 23.9
+    },
+    {
+      "id": 6,
+      "title": "👁❤U Conditioner",
+      "size": "4L",
+      "price": 27.98
+    },
+    {
+      "id": 7,
+      "title": "👁❤U Body Wash",
+      "size": "950ml",
+      "price": 12.99
+    },
+    {
+      "id": 8,
+      "title": "👁❤U Body Wash",
+      "size": "600ml",
+      "price": 10.99
+    },
+    {
+      "id": 9,
+      "title": "👁❤U Body Wash",
+      "size": "4L",
+      "price": 35.99
+    },
+    {
+      "id": 10,
+      "title": "👁❤U Tooth Polish",
+      "size": "350ml",
+      "price": 6.99
+    },
+    {
+      "id": 11,
+      "title": "👁❤U Tooth Polish",
+      "size": "150ml",
+      "price": 3.99
+    },
+    {
+      "id": 12,
+      "title": "👁❤U Tooth Polish",
+      "size": "500ml",
+      "price": 9.99
+    }
+  ],
+  "students": [
+    {
+      "id": 1,
+      "givenName": "Ernesto",
+      "familyName": "Basoalto",
+      "email": "basoaltoe@saskpolytech.ca",
+      "phone": "306-659-4124",
+      "address": "1 Happy Place"
+    },
+    {
+      "id": 2,
+      "givenName": "Bob",
+      "familyName": "Smith",
+      "email": "bob@smith.ca",
+      "phone": "306-555-9999",
+      "address": "1 Sad Place"
+    },
+    {
+      "id": 3,
+      "givenName": "Sally",
+      "familyName": "Peters",
+      "email": "sally@peters.ca",
+      "phone": "306-555-1212",
+      "address": "1 Friendly Place"
+    },
+    {
+      "id": 4,
+      "givenName": "Wally",
+      "familyName": "West",
+      "email": "kid@flash.ca",
+      "phone": "306-222-8989",
+      "address": null
+    },
+    {
+      "id": 5,
+      "givenName": "Barry",
+      "familyName": "Allen",
+      "email": "flash@dc.ca",
+      "phone": "306-222-7676",
+      "address": null
+    },
+    {
+      "id": 6,
+      "givenName": "Bruce",
+      "familyName": "Wayne",
+      "email": "imbatman@dc.ca",
+      "phone": "306-280-2278",
+      "address": null
+    }
+  ],
+  "users": [
+    {
+      "id": 1,
+      "username": "ethan_armstrong",
+      "email": "armstrong@test.com",
+      "password": "03ac674216f3e15c761ee1a5e255f067953623c8b388b4459e13f978d7c846f4",
+      "credits": 198,
+      "unlocks": {
+        "colorTheme": [
+          "blue",
+          "green",
+          "orange"
+        ]
+      },
+      "activeModifiers": {
+        "colorTheme": "blue"
+      }
+    },
+    {
+      "id": 2,
+      "username": "test",
+      "email": "test@example.com",
+      "password": "03ac674216f3e15c761ee1a5e255f067953623c8b388b4459e13f978d7c846f4",
+      "credits": 60
+    },
+    {
+      "id": 3,
+      "username": "test1",
+      "email": "test1@test.com",
+      "password": "03ac674216f3e15c761ee1a5e255f067953623c8b388b4459e13f978d7c846f4",
+      "credits": 0
+    }
+  ],
+  "stats": [
+    {
+      "id": 1,
+      "twenty": {
+        "highScore": 60,
+        "gamesPlayed": 19,
+        "wins": 18,
+        "totalTime": 280299,
+        "fastestWin": 2204,
+        "previousGames": [
+          {
+            "date": 1749480861719,
+            "win": true,
+            "score": 60,
+            "time": 5367
+          },
+          {
+            "date": 1749480915106,
+            "win": true,
+            "score": 60,
+            "time": 8081
+          },
+          {
+            "date": 1749480968300,
+            "win": true,
+            "score": 60,
+            "time": 12534
+          },
+          {
+            "date": 1749481189155,
+            "win": true,
+            "score": 60,
+            "time": 3035
+          },
+          {
+            "date": 1749481367270,
+            "win": true,
+            "score": 60,
+            "time": 2204
+          }
+        ]
+      },
+      "memory": {
+        "highScore": 10,
+        "gamesPlayed": 20,
+        "wins": 14,
+        "totalTime": 187016,
+        "fastestWin": 2686,
+        "previousGames": [
+          {
+            "date": 1749478731668,
+            "win": false,
+            "score": 0,
+            "time": 18014
+          },
+          {
+            "date": 1749478916559,
+            "win": false,
+            "score": 0,
+            "time": 18016
+          },
+          {
+            "date": 1749478997416,
+            "win": false,
+            "score": 0,
+            "time": 18005
+          },
+          {
+            "date": 1749479145636,
+            "win": true,
+            "score": 4,
+            "time": 3117
+          },
+          {
+            "date": 1749479682183,
+            "win": true,
+            "score": 4,
+            "time": 5580
+          }
+        ]
+      }
+    },
+    {
+      "id": 2,
+      "twenty": {
+        "highScore": 60,
+        "gamesPlayed": 20,
+        "wins": 4,
+        "totalTime": 1148906,
+        "fastestWin": 2531,
+        "previousGames": [
+          {
+            "date": 1749856922554,
+            "win": false,
+            "score": 0,
+            "time": 90057
+          },
+          {
+            "date": 1749857177569,
+            "win": false,
+            "score": 0,
+            "time": 90157
+          },
+          {
+            "date": 1749857686314,
+            "win": false,
+            "score": 0,
+            "time": 90066
+          },
+          {
+            "date": 1749857999630,
+            "win": false,
+            "score": 0,
+            "time": 90039
+          },
+          {
+            "date": 1749858196528,
+            "win": false,
+            "score": 0,
+            "time": 54080
+          }
+        ]
+      },
+      "memory": {
+        "highScore": 0,
+        "gamesPlayed": 5,
+        "wins": 2,
+        "totalTime": 130335,
+        "fastestWin": 1960,
+        "previousGames": []
+      }
+    },
+    {
+      "id": 3,
+      "twenty": {
+        "highScore": 0,
+        "gamesPlayed": 0,
+        "wins": 0,
+        "totalTime": 0,
+        "fastestWin": 90000,
+        "previousGames": []
+      },
+      "memory": {
+        "highScore": 0,
+        "gamesPlayed": 0,
+        "wins": 0,
+        "totalTime": 0,
+        "fastestWin": 90000,
+        "previousGames": []
+      }
+    }
+  ]
+}

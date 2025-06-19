@@ -1,0 +1,58 @@
+{
+  "page1": [
+    {
+      "title": "👁❤U Body Wash",
+      "price": "$10.99"
+    },
+    {
+      "title": "👁❤U Body Wash",
+      "price": "$12.99"
+    },
+    {
+      "title": "👁❤U Body Wash",
+      "price": "$35.99"
+    },
+    {
+      "title": "👁❤U Conditioner",
+      "price": "$9.99"
+    },
+    {
+      "title": "👁❤U Conditioner",
+      "price": "$15.99"
+    }
+  ],
+
+  "page2": [
+    {
+      "title": "👁❤U Conditioner",
+      "price": "$27.98"
+    },
+    {
+      "title": "👁❤U Shampoo",
+      "price": "$8.99"
+    },
+    {
+      "title": "👁❤U Shampoo",
+      "price": "$14.99"
+    },
+    {
+      "title": "👁❤U Shampoo",
+      "price": "$23.90"
+    },
+    {
+      "title": "👁❤U Tooth Polish",
+      "price": "$3.99"
+    }
+  ],
+
+  "page3": [
+    {
+      "title": "👁❤U Tooth Polish",
+      "price": "$6.99"
+    },
+    {
+      "title": "👁❤U Tooth Polish",
+      "price": "$9.99"
+    }
+  ]
+}

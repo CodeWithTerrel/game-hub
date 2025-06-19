@@ -1,0 +1,28 @@
+{
+  "name": "my-vite-app",
+  "private": true,
+  "version": "0.0.0",
+  "type": "module",
+  "scripts": {
+    "start": "concurrently --kill-others \"npm run api\" \"npm run dev\"",
+    "api": "json-server --watch api-db.json --delay 10",
+    "dev": "vite --host",
+    "build": "vite build",
+    "preview": "vite preview",
+    "test": "cypress open",
+    "cy:e2e": "cypress run --spec cypress/e2e/**/*.cy.js",
+    "cy:comp": "cypress run --component cypress/component/**/*.cy.js"
+  },
+  "devDependencies": {
+    "@cypress/mount-utils": "^4.1.2",
+    "concurrently": "^9.1.2",
+    "cypress": "^14.2.1",
+    "cypress-vite": "^1.6.0",
+    "json-server": "0.17.4",
+    "vite": "^6.2.0"
+  },
+  "dependencies": {
+    "crypto-js": "^4.2.0",
+    "navigo": "^8.11.1"
+  }
+}
