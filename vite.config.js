@@ -17,7 +17,7 @@ export default defineConfig(({ command, mode, isSsrBuild, isPreview }) => {
                  * to the /api path so that fetch requests DO NOT have hardcoded localhost urls
                  */
                 '/api': {
-                    target: 'http://localhost:3000',
+                    target: 'http://localhost:3001',
                     changeOrigin: true,
                     rewrite: (path) => path.replace(/^\/api/, ''),
                 },

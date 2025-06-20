@@ -79,7 +79,7 @@ export default function renderMemoryPage(
     </div>
   `;
 
-  element.appendChild(renderQuestionPopup());
+  // element.appendChild(renderQuestionPopup());
 
   gameData.grid = document.getElementById('memory-grid');
 
@@ -125,7 +125,7 @@ function startGame() {
   gameData.matched = [];
 
   const totalPairs = Math.trunc((document.getElementById('memory-cards').valueAsNumber || 4) / 2);
-  gameData.duration = totalPairs * 9;
+  gameData.duration = totalPairs * 4;
 
   gameData.deck = createDeck(totalPairs).shuffle();
 
