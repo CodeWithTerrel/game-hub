@@ -22,6 +22,7 @@ export default defineConfig(({ command, mode, isSsrBuild, isPreview }) => {
                     rewrite: (path) => path.replace(/^\/api/, ''),
                 },
             },
+            allowedHosts: true,
             /**
              * CORS prevents cross scripting attacks but can be annoying during development.
              * Setting server.cors to true allows any website to send requests to your 

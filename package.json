@@ -5,7 +5,7 @@
   "type": "module",
   "scripts": {
     "start": "concurrently --kill-others \"npm run api\" \"npm run dev\"",
-    "api": "json-server --watch api-db.json --delay 10 --port 3001",
+    "api": "json-server --watch api-db.json --port 3001",
     "dev": "vite --host",
     "build": "vite build",
     "preview": "vite preview",

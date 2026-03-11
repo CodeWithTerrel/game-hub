@@ -31,8 +31,8 @@ import renderQuestionPopup from "./utilities/question-util.js";
  * @param {*} params - optional values, objects, or functions needed to render on the page
  */
 export default function renderMemoryPage(
-  element = document.createElement('div'), /*default - new div element*/
-  params = { title: 'Memory Match' } /*default*/
+    element = document.createElement('div'), /*default - new div element*/
+    params = { title: 'Memory Match' } /*default*/
 ) {
   updateNavBar({title: params.title, showBackButton: true});
 
@@ -43,7 +43,7 @@ export default function renderMemoryPage(
           <div class="card">
             <div class="card-body">
               <h5 class="card-title">Game Settings:</h5>
-              <label>Cards: <input id="memory-cards" type="number" min="4" max="40" step="2" value="12" /></label><br>
+              <label>Cards: <input id="memory-pairs" type="range" min="2" max="20" value="6" /> 12</label><br>
               <button id="new-game-button" class="btn btn-primary mt-2">New Game</button>
             </div>
           </div>
@@ -83,9 +83,9 @@ export default function renderMemoryPage(
 
   gameData.grid = document.getElementById('memory-grid');
 
-  const pairs = $('#memory-cards');
-  pairs.on('change', () => {
-    if (gameData.matched.length === 0) startGame();
+  const pairs = $('#memory-pairs');
+  pairs.on('input', function () {
+    this.nextSibling.textContent = ' ' + (this.valueAsNumber * 2);
   });
 
   $('#new-game-button, #play-again-button').on('click', startGame);
@@ -124,8 +124,8 @@ function startGame() {
   gameData.flipped = [];
   gameData.matched = [];
 
-  const totalPairs = Math.trunc((document.getElementById('memory-cards').valueAsNumber || 4) / 2);
-  gameData.duration = totalPairs * 4;
+  const totalPairs = document.getElementById('memory-pairs').valueAsNumber;
+  gameData.duration = totalPairs * 5;
 
   gameData.deck = createDeck(totalPairs).shuffle();
 
